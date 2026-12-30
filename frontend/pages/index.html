@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olimpo</title>
+    <link rel="stylesheet" href="../style/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="image">
+        
+        <header>
+          <h1>OLIMPO</h1>
+        </header>
+        <img src="../../docs/imagemBase.jpg" alt="imagem colorida de base" />
+      </div>
+      <div class="actions">
+        <h1>Faça o seu cadastro para entrar no</h1>
+        <h1 class="whoCalled">OLIMPO</h1>
+
+        <form class="register" id="register">
+          <div class="field">
+            <label for="name">Nome</label>
+            <input maxlength="100" id="name" placeholder="Como você quer ser chamado? " required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input maxlength="255" id="email" type="email" placeholder="voce@gmail.com" required />
+          </div>
+
+          <div class="field">
+            <label for="password">Senha</label>
+            <input minlength="12" maxlength="64" id="password" type="password" placeholder="" required />
+            <span class="hint-field">Mínimo de 12 caracteres e limite de 64.</span>
+          </div>
+
+          <div class="field">
+            <label for="confirm-password">Confirmar senha</label>
+            <input minlength="8" id="confirmar-senha" type="password" placeholder="" required />
+            <p id="form-error" class="form-error"></p>
+          </div>
+
+          <button type="submit" id="btn.create-account" class="btn">Criar conta</button>
+        </form>
+
+        <hr />
+        <div class="other-actions">
+          <p>Ou continue com</p>
+          <button class="btn-google" id="loginGoogle">
+            <img src="https://www.google.com/favicon.ico" alt="Google" />
+            Entrar com Google
+          </button>
+          <button class="btn-GitHub" id="loginGitHub">
+            <img src="https://github.githubassets.com/favicon.ico" alt="GitHub" />
+            Entrar com GitHub
+          </button>
+        </div>
+        <div class="accept">
+          <input type="checkbox" id="aceitarTermos" required />
+          <label for="aceitarTermos">
+            Li e concordo com os
+            <a href="termos.html#termos" target="_blank" rel="noopener">termos de uso</a>
+            e a
+            <a href="termos.html#privacidade" target="_blank" rel="noopener">política de privacidade</a>
+          </label>
+        </div>
+        <p class="auth-alternativa">Já tem uma conta? <a href="login.html">Entrar</a></p>
+
+      </div>
+    </div>
+
+    <script src="../javascript/config.js"></script>
+    <script src="../javascript/index.js"></script>
+  </body>
+</html>
