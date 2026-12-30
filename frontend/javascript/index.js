@@ -2,15 +2,16 @@ const password = document.getElementById("password");
 const confirmPassword = document.getElementById("confirm-password");
 
 const btn_createAccount = document.getElementById("btn.create-account");
-btn_createAccount.addEventListener("click", async () => {
-  if (password !== confirmPassword) {
+btn_createAccount.addEventListener("click", async (event) => {
+  event.preventDefault();
+  if (password.value != confirmPassword.value) {
     const form_error = document.getElementById("form-error");
     form_error.textContent = "As senhas são diferentes";
     return false;
-  } else if (password === confirmPassword) {
+  } else if (password.value === confirmPassword.value) {
     const name = document.getElementById("name").value;
     const email = document.getElementById("email").value;
-    creataAccont(email, name, password);
+    await creataAccont(email, name, password.value);
   }
 });
 
@@ -29,5 +30,7 @@ async function creataAccont(email, name, password) {
   });
 
   if (response.status === 200) {
+    const form_error = document.getElementById("form-error");
+    form_error.textContent = "Tudo certo parceiro";
   }
 }
